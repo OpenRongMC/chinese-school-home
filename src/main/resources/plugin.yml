@@ -1,0 +1,11 @@
+name: Chinese-style-school-and-home-Paper-Edition
+version: "0.90.2"
+main: dev.rong.school.SchoolPlugin
+api-version: "1.20"
+authors:
+  - "爱玩电脑的小融融"
+  - "江竹雨offical"
+  - "Variapieabe5171"
+description: "Chinese-style school and home Paper Edition. Minecraft 1.20 through 26.3. MIT."
+depend:
+  - CraftEngine

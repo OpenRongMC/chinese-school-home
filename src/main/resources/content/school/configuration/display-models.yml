@@ -1,0 +1,1156 @@
+items:
+  school:m_ac_bracket:
+    material: paper
+    model: school:block/ac_bracket
+  school:m_ac_large_out:
+    material: paper
+    model: school:block/ac_large_out
+  school:m_ac_nvidia:
+    material: paper
+    model: school:block/ac_nvidia
+  school:m_ac_out:
+    material: paper
+    model: school:block/ac_out
+  school:m_acin_b:
+    material: paper
+    model: school:block/acin_b
+  school:m_acina:
+    material: paper
+    model: school:block/acina
+  school:m_activeopticalaccessdevices:
+    material: paper
+    model: school:block/activeopticalaccessdevices
+  school:m_aeat:
+    material: paper
+    model: school:block/aeat
+  school:m_alcohol_lamp:
+    material: paper
+    model: school:block/alcohol_lamp
+  school:m_alopc:
+    material: paper
+    model: school:block/alopc
+  school:m_alopc_2:
+    material: paper
+    model: school:block/alopc_2
+  school:m_antitheftnets_1_x_1:
+    material: paper
+    model: school:block/antitheftnets_1_x_1
+  school:m_antitheftnets_1_x_2:
+    material: paper
+    model: school:block/antitheftnets_1_x_2
+  school:m_antitheftnets_2_x_1:
+    material: paper
+    model: school:block/antitheftnets_2_x_1
+  school:m_antitheftnets_2x_2:
+    material: paper
+    model: school:block/antitheftnets_2x_2
+  school:m_antitheftnets_air:
+    material: paper
+    model: school:block/antitheftnets_air
+  school:m_balance:
+    material: paper
+    model: school:block/balance
+  school:m_bdp:
+    material: paper
+    model: school:block/bdp
+  school:m_billboards:
+    material: paper
+    model: school:block/billboards
+  school:m_bipom_86t:
+    material: paper
+    model: school:block/bipom_86t
+  school:m_black_board:
+    material: paper
+    model: school:block/black_board
+  school:m_black_board_light:
+    material: paper
+    model: school:block/black_board_light
+  school:m_blackconcretestair:
+    material: paper
+    model: school:block/blackconcretestair
+  school:m_blackconcretewall:
+    material: paper
+    model: school:block/blackconcretewall
+  school:m_blacktallwall:
+    material: paper
+    model: school:block/blacktallwall
+  school:m_blacktallwallcorner:
+    material: paper
+    model: school:block/blacktallwallcorner
+  school:m_blacktiles:
+    material: paper
+    model: school:block/blacktiles
+  school:m_blueconcretestairq:
+    material: paper
+    model: school:block/blueconcretestairq
+  school:m_blueconcretewall:
+    material: paper
+    model: school:block/blueconcretewall
+  school:m_bluemusicchair:
+    material: paper
+    model: school:block/bluemusicchair
+  school:m_bluetallwall:
+    material: paper
+    model: school:block/bluetallwall
+  school:m_bluetallwallcorner:
+    material: paper
+    model: school:block/bluetallwallcorner
+  school:m_boe:
+    material: paper
+    model: school:block/boe
+  school:m_books:
+    material: paper
+    model: school:block/books
+  school:m_brickwall:
+    material: paper
+    model: school:block/brickwall
+  school:m_broadcastcrew:
+    material: paper
+    model: school:block/broadcastcrew
+  school:m_bsa:
+    material: paper
+    model: school:block/bsa
+  school:m_bsar:
+    material: paper
+    model: school:block/bsar
+  school:m_bsarb:
+    material: paper
+    model: school:block/bsarb
+  school:m_bv:
+    material: paper
+    model: school:block/bv
+  school:m_caasementwindows_1x_2:
+    material: paper
+    model: school:block/caasementwindows_1x_2
+  school:m_caasementwindows_1x_22:
+    material: paper
+    model: school:block/caasementwindows_1x_22
+  school:m_cafeteriakitchensink:
+    material: paper
+    model: school:block/cafeteriakitchensink
+  school:m_canteeninsulatedtable:
+    material: paper
+    model: school:block/canteeninsulatedtable
+  school:m_canteenkitchencountertop:
+    material: paper
+    model: school:block/canteenkitchencountertop
+  school:m_canteenkitchenrefrigerator:
+    material: paper
+    model: school:block/canteenkitchenrefrigerator
+  school:m_canteenkitchenstove:
+    material: paper
+    model: school:block/canteenkitchenstove
+  school:m_casementwindows:
+    material: paper
+    model: school:block/casementwindows
+  school:m_casementwindows_1:
+    material: paper
+    model: school:block/casementwindows_1
+  school:m_casementwindows_11:
+    material: paper
+    model: school:block/casementwindows_11
+  school:m_casementwindows_12:
+    material: paper
+    model: school:block/casementwindows_12
+  school:m_casementwindows_1x_12:
+    material: paper
+    model: school:block/casementwindows_1x_12
+  school:m_casementwindows_1x_13:
+    material: paper
+    model: school:block/casementwindows_1x_13
+  school:m_casementwindows_1x_2:
+    material: paper
+    model: school:block/casementwindows_1x_2
+  school:m_casementwindows_1x_21:
+    material: paper
+    model: school:block/casementwindows_1x_21
+  school:m_casementwindows_1x_22:
+    material: paper
+    model: school:block/casementwindows_1x_22
+  school:m_casementwindows_1x_23:
+    material: paper
+    model: school:block/casementwindows_1x_23
+  school:m_certificate_of_merit:
+    material: paper
+    model: school:block/certificate_of_merit
+  school:m_chair:
+    material: paper
+    model: school:block/chair
+  school:m_choa_rr:
+    material: paper
+    model: school:block/choa_rr
+  school:m_circularairconditioning:
+    material: paper
+    model: school:block/circularairconditioning
+  school:m_classcard:
+    material: paper
+    model: school:block/classcard
+  school:m_classcard_2:
+    material: paper
+    model: school:block/classcard_2
+  school:m_classcard_3:
+    material: paper
+    model: school:block/classcard_3
+  school:m_classroom_iron_door:
+    material: paper
+    model: school:item/classroom_iron_door
+  school:m_classroom_light:
+    material: paper
+    model: school:block/classroom_light
+  school:m_classroomdoors:
+    material: paper
+    model: school:item/classroomdoors
+  school:m_co_2_gc:
+    material: paper
+    model: school:block/co_2_gc
+  school:m_co_2_swm:
+    material: paper
+    model: school:block/co_2_swm
+  school:m_codeforstudents:
+    material: paper
+    model: school:block/codeforstudents
+  school:m_cornerwindows:
+    material: paper
+    model: school:block/cornerwindows
+  school:m_cornerwindows_1:
+    material: paper
+    model: school:block/cornerwindows_1
+  school:m_cornerwindows_2:
+    material: paper
+    model: school:block/cornerwindows_2
+  school:m_cornerwindows_3:
+    material: paper
+    model: school:block/cornerwindows_3
+  school:m_cornerwindows_hengsu:
+    material: paper
+    model: school:block/cornerwindows_hengsu
+  school:m_cornerwindows_hengsu_1:
+    material: paper
+    model: school:block/cornerwindows_hengsu_1
+  school:m_cornerwindows_hengsu_3:
+    material: paper
+    model: school:block/cornerwindows_hengsu_3
+  school:m_cornerwindows_hengsu_4:
+    material: paper
+    model: school:block/cornerwindows_hengsu_4
+  school:m_cornerwindowssmall:
+    material: paper
+    model: school:block/cornerwindowssmall
+  school:m_cornerwindowssmall_1:
+    material: paper
+    model: school:block/cornerwindowssmall_1
+  school:m_cornerwindowssmall_2:
+    material: paper
+    model: school:block/cornerwindowssmall_2
+  school:m_cornerwindowssmall_3:
+    material: paper
+    model: school:block/cornerwindowssmall_3
+  school:m_corporatdesk:
+    material: paper
+    model: school:block/corporatdesk
+  school:m_crttv:
+    material: paper
+    model: school:block/crttv
+  school:m_curtain:
+    material: paper
+    model: school:block/curtain
+  school:m_desk:
+    material: paper
+    model: school:block/desk
+  school:m_deskwithdesktopcomputer:
+    material: paper
+    model: school:block/deskwithdesktopcomputer
+  school:m_dtmbdvbt:
+    material: paper
+    model: school:block/dtmbdvbt
+  school:m_dvbcable:
+    material: paper
+    model: school:block/dvbcable
+  school:m_dvbts:
+    material: paper
+    model: school:block/dvbts
+  school:m_easicamera:
+    material: paper
+    model: school:block/easicamera
+  school:m_everyday:
+    material: paper
+    model: school:block/everyday
+  school:m_extralargeslidingwindows:
+    material: paper
+    model: school:block/extralargeslidingwindows
+  school:m_extralargeslidingwindows_1:
+    material: paper
+    model: school:block/extralargeslidingwindows_1
+  school:m_extralargeslidingwindows_black:
+    material: paper
+    model: school:block/extralargeslidingwindows_black
+  school:m_extralargeslidingwindows_black_1:
+    material: paper
+    model: school:block/extralargeslidingwindows_black_1
+  school:m_extralargeslidingwindows_blue:
+    material: paper
+    model: school:block/extralargeslidingwindows_blue
+  school:m_extralargeslidingwindows_blue_1:
+    material: paper
+    model: school:block/extralargeslidingwindows_blue_1
+  school:m_extralargeslidingwindows_green:
+    material: paper
+    model: school:block/extralargeslidingwindows_green
+  school:m_extralargeslidingwindows_green_1:
+    material: paper
+    model: school:block/extralargeslidingwindows_green_1
+  school:m_ferul:
+    material: paper
+    model: school:block/ferul
+  school:m_fitnesstreadmill:
+    material: paper
+    model: school:block/fitnesstreadmill
+  school:m_fluorescentlamps:
+    material: paper
+    model: school:block/fluorescentlamps
+  school:m_fm_radio:
+    material: paper
+    model: school:block/fm_radio
+  school:m_fu:
+    material: paper
+    model: school:block/fu
+  school:m_glass_door:
+    material: paper
+    model: school:item/glass_door
+  school:m_glass_floor:
+    material: paper
+    model: school:block/glass_floor
+  school:m_gponxgsponccolt:
+    material: paper
+    model: school:block/gponxgsponccolt
+  school:m_greenconcretestair:
+    material: paper
+    model: school:block/greenconcretestair
+  school:m_greenconcretewall:
+    material: paper
+    model: school:block/greenconcretewall
+  school:m_greendoubleglasswindows:
+    material: paper
+    model: school:block/greendoubleglasswindows
+  school:m_greenmusicchair:
+    material: paper
+    model: school:block/greenmusicchair
+  school:m_greentallwall:
+    material: paper
+    model: school:block/greentallwall
+  school:m_greentallwallcorner:
+    material: paper
+    model: school:block/greentallwallcorner
+  school:m_greenvintageglasswindows_1:
+    material: paper
+    model: school:block/greenvintageglasswindows_1
+  school:m_greyconcretestair:
+    material: paper
+    model: school:block/greyconcretestair
+  school:m_greyconcretewall:
+    material: paper
+    model: school:block/greyconcretewall
+  school:m_greytallwall:
+    material: paper
+    model: school:block/greytallwall
+  school:m_greytallwallcorner:
+    material: paper
+    model: school:block/greytallwallcorner
+  school:m_halfwallfence:
+    material: paper
+    model: school:block/halfwallfence
+  school:m_highspeedrailrailings:
+    material: paper
+    model: school:block/highspeedrailrailings
+  school:m_hpc:
+    material: paper
+    model: school:block/hpc
+  school:m_hpmpc:
+    material: paper
+    model: school:block/hpmpc
+  school:m_ironbars:
+    material: paper
+    model: school:block/ironbars
+  school:m_it_must_have_been_the_client:
+    material: paper
+    model: school:block/it_must_have_been_the_client
+  school:m_june_1st_childrens_network:
+    material: paper
+    model: school:block/june_1st_childrens_network
+  school:m_laboratory_cabinet:
+    material: paper
+    model: school:block/laboratory_cabinet
+  school:m_laboratory_chair:
+    material: paper
+    model: school:block/laboratory_chair
+  school:m_laboratory_desk:
+    material: paper
+    model: school:block/laboratory_desk
+  school:m_laboratory_light:
+    material: paper
+    model: school:block/laboratory_light
+  school:m_laboratory_pool:
+    material: paper
+    model: school:block/laboratory_pool
+  school:m_laboratoryexhausthood:
+    material: paper
+    model: school:block/laboratoryexhausthood
+  school:m_laboratoryexhausthood_2_x_2:
+    material: paper
+    model: school:block/laboratoryexhausthood_2_x_2
+  school:m_laptop:
+    material: paper
+    model: school:block/laptop
+  school:m_laptop_on:
+    material: paper
+    model: school:block/laptop_on
+  school:m_largeglassslidingwindows:
+    material: paper
+    model: school:block/largeglassslidingwindows
+  school:m_largeglassslidingwindowsblack:
+    material: paper
+    model: school:block/largeglassslidingwindowsblack
+  school:m_largeglassslidingwindowsblue:
+    material: paper
+    model: school:block/largeglassslidingwindowsblue
+  school:m_largeglassslidingwindowsgreen:
+    material: paper
+    model: school:block/largeglassslidingwindowsgreen
+  school:m_largeglasswindow:
+    material: paper
+    model: school:block/largeglasswindow
+  school:m_largeglasswindow_green:
+    material: paper
+    model: school:block/largeglasswindow_green
+  school:m_largeglasswindow_q:
+    material: paper
+    model: school:block/largeglasswindow_q
+  school:m_largeglasswindows_black:
+    material: paper
+    model: school:block/largeglasswindows_black
+  school:m_largeglasswindows_blue:
+    material: paper
+    model: school:block/largeglasswindows_blue
+  school:m_largeslidingwindobbk:
+    material: paper
+    model: school:block/largeslidingwindobbk
+  school:m_largeslidingwindow:
+    material: paper
+    model: school:block/largeslidingwindow
+  school:m_largeslidingwindow_1:
+    material: paper
+    model: school:block/largeslidingwindow_1
+  school:m_largeslidingwindow_green_1:
+    material: paper
+    model: school:block/largeslidingwindow_green_1
+  school:m_largeslidingwindows:
+    material: paper
+    model: school:block/largeslidingwindows
+  school:m_largeslidingwindows_1:
+    material: paper
+    model: school:block/largeslidingwindows_1
+  school:m_largeslidingwindows_bl:
+    material: paper
+    model: school:block/largeslidingwindows_bl
+  school:m_largeslidingwindows_black:
+    material: paper
+    model: school:block/largeslidingwindows_black
+  school:m_largeslidingwindows_black_1:
+    material: paper
+    model: school:block/largeslidingwindows_black_1
+  school:m_largeslidingwindows_bll:
+    material: paper
+    model: school:block/largeslidingwindows_bll
+  school:m_largeslidingwindows_blue:
+    material: paper
+    model: school:block/largeslidingwindows_blue
+  school:m_largeslidingwindows_blue_1:
+    material: paper
+    model: school:block/largeslidingwindows_blue_1
+  school:m_largeslidingwindows_ge:
+    material: paper
+    model: school:block/largeslidingwindows_ge
+  school:m_largeslidingwindows_gf:
+    material: paper
+    model: school:block/largeslidingwindows_gf
+  school:m_largeslidingwindows_green:
+    material: paper
+    model: school:block/largeslidingwindows_green
+  school:m_largeslidingwindowsbbk:
+    material: paper
+    model: school:block/largeslidingwindowsbbk
+  school:m_largetiles:
+    material: paper
+    model: school:block/largetiles
+  school:m_lawn:
+    material: paper
+    model: school:block/lawn
+  school:m_lhot_ca_6140l:
+    material: paper
+    model: school:block/lhot_ca_6140l
+  school:m_lightcatsettopbox:
+    material: paper
+    model: school:block/lightcatsettopbox
+  school:m_loudspeaker:
+    material: paper
+    model: school:block/loudspeaker
+  school:m_ltabsw:
+    material: paper
+    model: school:block/ltabsw
+  school:m_ltabswb:
+    material: paper
+    model: school:block/ltabswb
+  school:m_ltabswbo:
+    material: paper
+    model: school:block/ltabswbo
+  school:m_ltabswg:
+    material: paper
+    model: school:block/ltabswg
+  school:m_ltabswgo:
+    material: paper
+    model: school:block/ltabswgo
+  school:m_ltabswo:
+    material: paper
+    model: school:block/ltabswo
+  school:m_ltabswu:
+    material: paper
+    model: school:block/ltabswu
+  school:m_ltabswuo:
+    material: paper
+    model: school:block/ltabswuo
+  school:m_main_unit:
+    material: paper
+    model: school:block/main_unit
+  school:m_marbletiles:
+    material: paper
+    model: school:block/marbletiles
+  school:m_minigreenvintageglasswindows:
+    material: paper
+    model: school:block/minigreenvintageglasswindows
+  school:m_minigreenvintageglasswindows_1:
+    material: paper
+    model: school:block/minigreenvintageglasswindows_1
+  school:m_minislidingwindow:
+    material: paper
+    model: school:block/minislidingwindow
+  school:m_minislidingwindow_1:
+    material: paper
+    model: school:block/minislidingwindow_1
+  school:m_minislidingwindow_black:
+    material: paper
+    model: school:block/minislidingwindow_black
+  school:m_minislidingwindow_black_1:
+    material: paper
+    model: school:block/minislidingwindow_black_1
+  school:m_minislidingwindow_blue:
+    material: paper
+    model: school:block/minislidingwindow_blue
+  school:m_minislidingwindow_blue_1:
+    material: paper
+    model: school:block/minislidingwindow_blue_1
+  school:m_minislidingwindow_green:
+    material: paper
+    model: school:block/minislidingwindow_green
+  school:m_minislidingwindow_green_1:
+    material: paper
+    model: school:block/minislidingwindow_green_1
+  school:m_mle:
+    material: paper
+    model: school:block/mle
+  school:m_mobile_red_flags:
+    material: paper
+    model: school:block/mobile_red_flags
+  school:m_mobileblack:
+    material: paper
+    model: school:block/mobileblack
+  school:m_mopsink:
+    material: paper
+    model: school:block/mopsink
+  school:m_ndvr:
+    material: paper
+    model: school:block/ndvr
+  school:m_nocrttv:
+    material: paper
+    model: school:block/nocrttv
+  school:m_notv:
+    material: paper
+    model: school:block/notv
+  school:m_o_rb:
+    material: paper
+    model: school:block/o_rb
+  school:m_offs_network:
+    material: paper
+    model: school:block/offs_network
+  school:m_oic:
+    material: paper
+    model: school:block/oic
+  school:m_old_pc:
+    material: paper
+    model: school:block/old_pc
+  school:m_old_pc_gslc:
+    material: paper
+    model: school:block/old_pc_gslc
+  school:m_old_pc_on:
+    material: paper
+    model: school:block/old_pc_on
+  school:m_on_deskwithdesktopcomputer:
+    material: paper
+    model: school:block/on_deskwithdesktopcomputer
+  school:m_onc:
+    material: paper
+    model: school:block/onc
+  school:m_oncq:
+    material: paper
+    model: school:block/oncq
+  school:m_ontheminislidingwindow:
+    material: paper
+    model: school:block/ontheminislidingwindow
+  school:m_ontheminislidingwindow_1:
+    material: paper
+    model: school:block/ontheminislidingwindow_1
+  school:m_ontheminislidingwindow_black:
+    material: paper
+    model: school:block/ontheminislidingwindow_black
+  school:m_ontheminislidingwindow_black_1:
+    material: paper
+    model: school:block/ontheminislidingwindow_black_1
+  school:m_ontheminislidingwindow_blue:
+    material: paper
+    model: school:block/ontheminislidingwindow_blue
+  school:m_ontheminislidingwindow_blue_1:
+    material: paper
+    model: school:block/ontheminislidingwindow_blue_1
+  school:m_ontheminislidingwindow_green:
+    material: paper
+    model: school:block/ontheminislidingwindow_green
+  school:m_ontheminislidingwindow_green_1:
+    material: paper
+    model: school:block/ontheminislidingwindow_green_1
+  school:m_orangeconcretestair:
+    material: paper
+    model: school:block/orangeconcretestair
+  school:m_orangeconcretestair_q:
+    material: paper
+    model: school:block/orangeconcretestair_q
+  school:m_orangemusicchair:
+    material: paper
+    model: school:block/orangemusicchair
+  school:m_orangetallwall:
+    material: paper
+    model: school:block/orangetallwall
+  school:m_orangetallwallcorner:
+    material: paper
+    model: school:block/orangetallwallcorner
+  school:m_orbq:
+    material: paper
+    model: school:block/orbq
+  school:m_outdoorslidingdoors:
+    material: paper
+    model: school:block/outdoorslidingdoors
+  school:m_outdoorslidingdoors_1:
+    material: paper
+    model: school:block/outdoorslidingdoors_1
+  school:m_outdoorspeakers:
+    material: paper
+    model: school:block/outdoorspeakers
+  school:m_outdoortiles:
+    material: paper
+    model: school:block/outdoortiles
+  school:m_p_con:
+    material: paper
+    model: school:block/p_con
+  school:m_pc:
+    material: paper
+    model: school:block/pc
+  school:m_pcdelk:
+    material: paper
+    model: school:block/pcdelk
+  school:m_pcl:
+    material: paper
+    model: school:block/pcl
+  school:m_pclon:
+    material: paper
+    model: school:block/pclon
+  school:m_pcmc:
+    material: paper
+    model: school:block/pcmc
+  school:m_pcw_10:
+    material: paper
+    model: school:block/pcw_10
+  school:m_pcw_7:
+    material: paper
+    model: school:block/pcw_7
+  school:m_pcw_8:
+    material: paper
+    model: school:block/pcw_8
+  school:m_pcwxp:
+    material: paper
+    model: school:block/pcwxp
+  school:m_pipe:
+    material: paper
+    model: school:block/pipe
+  school:m_pipeb:
+    material: paper
+    model: school:block/pipeb
+  school:m_pipec:
+    material: paper
+    model: school:block/pipec
+  school:m_piped:
+    material: paper
+    model: school:block/piped
+  school:m_pipee:
+    material: paper
+    model: school:block/pipee
+  school:m_pipef:
+    material: paper
+    model: school:block/pipef
+  school:m_pipeg:
+    material: paper
+    model: school:block/pipeg
+  school:m_pipeh:
+    material: paper
+    model: school:block/pipeh
+  school:m_pipei:
+    material: paper
+    model: school:block/pipei
+  school:m_pipej:
+    material: paper
+    model: school:block/pipej
+  school:m_podium:
+    material: paper
+    model: school:block/podium
+  school:m_pof:
+    material: paper
+    model: school:block/pof
+  school:m_printer:
+    material: paper
+    model: school:block/printer
+  school:m_projector:
+    material: paper
+    model: school:block/projector
+  school:m_prs:
+    material: paper
+    model: school:block/prs
+  school:m_pushandpullchalkboard_1:
+    material: paper
+    model: school:block/pushandpullchalkboard_1
+  school:m_pushandpullchalkboard_2:
+    material: paper
+    model: school:block/pushandpullchalkboard_2
+  school:m_pushandpullchalkboard_3:
+    material: paper
+    model: school:block/pushandpullchalkboard_3
+  school:m_pushandpullchalkboard_4:
+    material: paper
+    model: school:block/pushandpullchalkboard_4
+  school:m_q_largeglassslidingwindows:
+    material: paper
+    model: school:block/q_largeglassslidingwindows
+  school:m_q_largeglassslidingwindowsblack:
+    material: paper
+    model: school:block/q_largeglassslidingwindowsblack
+  school:m_q_largeglassslidingwindowsblue:
+    material: paper
+    model: school:block/q_largeglassslidingwindowsblue
+  school:m_q_largeglassslidingwindowsgreen:
+    material: paper
+    model: school:block/q_largeglassslidingwindowsgreen
+  school:m_radiator:
+    material: paper
+    model: school:block/radiator
+  school:m_re_dconcretestair:
+    material: paper
+    model: school:block/re_dconcretestair
+  school:m_re_dtallwallcorner:
+    material: paper
+    model: school:block/re_dtallwallcorner
+  school:m_recalsoom:
+    material: paper
+    model: school:block/recalsoom
+  school:m_redconcretewall:
+    material: paper
+    model: school:block/redconcretewall
+  school:m_redmusicchair:
+    material: paper
+    model: school:block/redmusicchair
+  school:m_redtallwall:
+    material: paper
+    model: school:block/redtallwall
+  school:m_restaurantexhausthood:
+    material: paper
+    model: school:block/restaurantexhausthood
+  school:m_rhot_ca_6140l:
+    material: paper
+    model: school:block/rhot_ca_6140l
+  school:m_rockerboardforchildren:
+    material: paper
+    model: school:block/rockerboardforchildren
+  school:m_rorh:
+    material: paper
+    model: school:block/rorh
+  school:m_rrh:
+    material: paper
+    model: school:block/rrh
+  school:m_rs:
+    material: paper
+    model: school:block/rs
+  school:m_satellitetelevision:
+    material: paper
+    model: school:block/satellitetelevision
+  school:m_sc:
+    material: paper
+    model: school:block/sc
+  school:m_sc_1:
+    material: paper
+    model: school:block/sc_1
+  school:m_sc_2:
+    material: paper
+    model: school:block/sc_2
+  school:m_school_bell_controller:
+    material: paper
+    model: school:block/school_bell_controller
+  school:m_schooltables:
+    material: paper
+    model: school:block/schooltables
+  school:m_screen:
+    material: paper
+    model: school:block/screen
+  school:m_see_10:
+    material: paper
+    model: school:block/see_10
+  school:m_seewo:
+    material: paper
+    model: school:block/seewo
+  school:m_seewo_bsod:
+    material: paper
+    model: school:block/seewo_bsod
+  school:m_seewo_on:
+    material: paper
+    model: school:block/seewo_on
+  school:m_setsquarebla:
+    material: paper
+    model: school:block/setsquarebla
+  school:m_sidewalk:
+    material: paper
+    model: school:block/sidewalk
+  school:m_slantaircondition:
+    material: paper
+    model: school:block/slantaircondition
+  school:m_slidingwindows:
+    material: paper
+    model: school:block/slidingwindows
+  school:m_slidingwindows_1:
+    material: paper
+    model: school:block/slidingwindows_1
+  school:m_slidingwindows_black:
+    material: paper
+    model: school:block/slidingwindows_black
+  school:m_slidingwindows_black_1:
+    material: paper
+    model: school:block/slidingwindows_black_1
+  school:m_slidingwindows_blue:
+    material: paper
+    model: school:block/slidingwindows_blue
+  school:m_slidingwindows_blue_1:
+    material: paper
+    model: school:block/slidingwindows_blue_1
+  school:m_slidingwindows_green:
+    material: paper
+    model: school:block/slidingwindows_green
+  school:m_slidingwindows_green_1:
+    material: paper
+    model: school:block/slidingwindows_green_1
+  school:m_smallslidingwindo:
+    material: paper
+    model: school:block/smallslidingwindo
+  school:m_smallslidingwindo_1:
+    material: paper
+    model: school:block/smallslidingwindo_1
+  school:m_smallslidingwindobbk:
+    material: paper
+    model: school:block/smallslidingwindobbk
+  school:m_smallslidingwindobk:
+    material: paper
+    model: school:block/smallslidingwindobk
+  school:m_smallslidingwindow:
+    material: paper
+    model: school:block/smallslidingwindow
+  school:m_smallslidingwindow_1:
+    material: paper
+    model: school:block/smallslidingwindow_1
+  school:m_smallslidingwindow_black:
+    material: paper
+    model: school:block/smallslidingwindow_black
+  school:m_smallslidingwindow_black_1:
+    material: paper
+    model: school:block/smallslidingwindow_black_1
+  school:m_smallslidingwindow_blue:
+    material: paper
+    model: school:block/smallslidingwindow_blue
+  school:m_smallslidingwindow_blue_1:
+    material: paper
+    model: school:block/smallslidingwindow_blue_1
+  school:m_smallslidingwindow_green:
+    material: paper
+    model: school:block/smallslidingwindow_green
+  school:m_smallslidingwindow_green_1:
+    material: paper
+    model: school:block/smallslidingwindow_green_1
+  school:m_smallslidingwindowgre:
+    material: paper
+    model: school:block/smallslidingwindowgre
+  school:m_smallslidingwindowgree:
+    material: paper
+    model: school:block/smallslidingwindowgree
+  school:m_smallslidinwindowblue:
+    material: paper
+    model: school:block/smallslidinwindowblue
+  school:m_smallslidiwindowblue:
+    material: paper
+    model: school:block/smallslidiwindowblue
+  school:m_smallwindows_1:
+    material: paper
+    model: school:block/smallwindows_1
+  school:m_smallwindowsblack:
+    material: paper
+    model: school:block/smallwindowsblack
+  school:m_smallwindowsblack_1:
+    material: paper
+    model: school:block/smallwindowsblack_1
+  school:m_smallwindowsblue:
+    material: paper
+    model: school:block/smallwindowsblue
+  school:m_smallwindowsblue_1:
+    material: paper
+    model: school:block/smallwindowsblue_1
+  school:m_smallwindowsgreen:
+    material: paper
+    model: school:block/smallwindowsgreen
+  school:m_smallwindowsgreen_1:
+    material: paper
+    model: school:block/smallwindowsgreen_1
+  school:m_smallwindowswhite:
+    material: paper
+    model: school:block/smallwindowswhite
+  school:m_smart_brand:
+    material: paper
+    model: school:block/smart_brand
+  school:m_smart_brand_on:
+    material: paper
+    model: school:block/smart_brand_on
+  school:m_spacewalker:
+    material: paper
+    model: school:block/spacewalker
+  school:m_spring_festival_couplets:
+    material: paper
+    model: school:block/spring_festival_couplets
+  school:m_squattingurinal:
+    material: paper
+    model: school:block/squattingurinal
+  school:m_squattingurinal_1:
+    material: paper
+    model: school:block/squattingurinal_1
+  school:m_sscreeed:
+    material: paper
+    model: school:block/sscreeed
+  school:m_ssw:
+    material: paper
+    model: school:block/ssw
+  school:m_sswb:
+    material: paper
+    model: school:block/sswb
+  school:m_sswbo:
+    material: paper
+    model: school:block/sswbo
+  school:m_sswg:
+    material: paper
+    model: school:block/sswg
+  school:m_sswo:
+    material: paper
+    model: school:block/sswo
+  school:m_sswog:
+    material: paper
+    model: school:block/sswog
+  school:m_sswou:
+    material: paper
+    model: school:block/sswou
+  school:m_sswu:
+    material: paper
+    model: school:block/sswu
+  school:m_strip_chandelier:
+    material: paper
+    model: school:block/strip_chandelier
+  school:m_studyhard:
+    material: paper
+    model: school:block/studyhard
+  school:m_tabletennistable:
+    material: paper
+    model: school:block/tabletennistable
+  school:m_tall_wall:
+    material: paper
+    model: school:block/tall_wall
+  school:m_tall_wall_corner:
+    material: paper
+    model: school:block/tall_wall_corner
+  school:m_tandempedaltrainer:
+    material: paper
+    model: school:block/tandempedaltrainer
+  school:m_tdsa:
+    material: paper
+    model: school:block/tdsa
+  school:m_terrazzo:
+    material: paper
+    model: school:block/terrazzo
+  school:m_tile:
+    material: paper
+    model: school:block/tile
+  school:m_toilet:
+    material: paper
+    model: school:block/toilet
+  school:m_toiletdoorpanels:
+    material: paper
+    model: school:block/toiletdoorpanels
+  school:m_toiletdoorpanels_mi:
+    material: paper
+    model: school:block/toiletdoorpanels_mi
+  school:m_toiletdoors:
+    material: paper
+    model: school:block/toiletdoors
+  school:m_toiletdoors_mi:
+    material: paper
+    model: school:block/toiletdoors_mi
+  school:m_toiletdoors_mion:
+    material: paper
+    model: school:block/toiletdoors_mion
+  school:m_toiletdoors_on:
+    material: paper
+    model: school:block/toiletdoors_on
+  school:m_top_lamp:
+    material: paper
+    model: school:block/top_lamp
+  school:m_tosao:
+    material: paper
+    model: school:block/tosao
+  school:m_tv:
+    material: paper
+    model: school:block/tv
+  school:m_tvdvb:
+    material: paper
+    model: school:block/tvdvb
+  school:m_ubuntu:
+    material: paper
+    model: school:block/ubuntu
+  school:m_ubuntu_seewo:
+    material: paper
+    model: school:block/ubuntu_seewo
+  school:m_upperwideglasswindows_black:
+    material: paper
+    model: school:block/upperwideglasswindows_black
+  school:m_upperwideglasswindows_ge:
+    material: paper
+    model: school:block/upperwideglasswindows_ge
+  school:m_upperwideglasswindows_green:
+    material: paper
+    model: school:block/upperwideglasswindows_green
+  school:m_upperwideglasswindows_greena:
+    material: paper
+    model: school:block/upperwideglasswindows_greena
+  school:m_upperwideglasswindows_wh:
+    material: paper
+    model: school:block/upperwideglasswindows_wh
+  school:m_upperwideglasswindowsbl_ue:
+    material: paper
+    model: school:block/upperwideglasswindowsbl_ue
+  school:m_upperwideglasswindowsblac_k_1:
+    material: paper
+    model: school:block/upperwideglasswindowsblac_k_1
+  school:m_urinal:
+    material: paper
+    model: school:block/urinal
+  school:m_visualacuitychart:
+    material: paper
+    model: school:block/visualacuitychart
+  school:m_waterdispenser:
+    material: paper
+    model: school:block/waterdispenser
+  school:m_white_board:
+    material: paper
+    model: school:block/white_board
+  school:m_white_concrete_stair:
+    material: paper
+    model: school:block/white_concrete_stair
+  school:m_white_concrete_wall:
+    material: paper
+    model: school:block/white_concrete_wall
+  school:m_wi_fi_6_cmont:
+    material: paper
+    model: school:block/wi_fi_6_cmont
+  school:m_wi_fi_7_hguont:
+    material: paper
+    model: school:block/wi_fi_7_hguont
+  school:m_wi_fi_7router:
+    material: paper
+    model: school:block/wi_fi_7router
+  school:m_window_black_down:
+    material: paper
+    model: school:block/window_black_down
+  school:m_window_black_down_single:
+    material: paper
+    model: school:block/window_black_down_single
+  school:m_window_black_up:
+    material: paper
+    model: school:block/window_black_up
+  school:m_window_black_up_single:
+    material: paper
+    model: school:block/window_black_up_single
+  school:m_window_old_down:
+    material: paper
+    model: school:block/window_old_down
+  school:m_window_old_down_single:
+    material: paper
+    model: school:block/window_old_down_single
+  school:m_window_old_up:
+    material: paper
+    model: school:block/window_old_up
+  school:m_window_old_up_single:
+    material: paper
+    model: school:block/window_old_up_single
+  school:m_window_white_down:
+    material: paper
+    model: school:block/window_white_down
+  school:m_window_white_down_single:
+    material: paper
+    model: school:block/window_white_down_single
+  school:m_window_white_up:
+    material: paper
+    model: school:block/window_white_up
+  school:m_window_white_up_single:
+    material: paper
+    model: school:block/window_white_up_single
+  school:m_windowairconditionerblackwindow:
+    material: paper
+    model: school:block/windowairconditionerblackwindow
+  school:m_windowairconditionerbluewindow:
+    material: paper
+    model: school:block/windowairconditionerbluewindow
+  school:m_windowairconditionergreenwindow:
+    material: paper
+    model: school:block/windowairconditionergreenwindow
+  school:m_windowairconditioning:
+    material: paper
+    model: school:block/windowairconditioning
+  school:m_yellowconcretestair:
+    material: paper
+    model: school:block/yellowconcretestair
+  school:m_yellowconcretewall:
+    material: paper
+    model: school:block/yellowconcretewall
+  school:m_yellowmusicchair:
+    material: paper
+    model: school:block/yellowmusicchair
+  school:m_yellowtallwall:
+    material: paper
+    model: school:block/yellowtallwall
+  school:m_yellowtallwallcorner:
+    material: paper
+    model: school:block/yellowtallwallcorner

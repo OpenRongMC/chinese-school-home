@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "school:block/it_must_have_been_the_client",
+    "up": "school:block/it_must_have_been_the_client",
+    "north": "school:block/it_must_have_been_the_client",
+    "east": "school:block/it_must_have_been_the_client",
+    "south": "school:block/it_must_have_been_the_client",
+    "west": "school:block/it_must_have_been_the_client",
+    "particle": "school:block/it_must_have_been_the_client"
+  },
+  "render_type": "solid"
+}

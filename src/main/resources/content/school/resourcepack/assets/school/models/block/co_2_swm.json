@@ -1,0 +1,9 @@
+{
+  "parent": "school:custom/co2_shielded_welding_machine",
+  "textures": {
+    "all": "school:block/co2_shielded_welding_machine",
+    "particle": "school:block/co2_shielded_welding_machine",
+    "0": "school:block/co2_shielded_welding_machine"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "school:custom/co2_gas_cylinder",
+  "textures": {
+    "all": "school:block/co2_gas_cylinder",
+    "particle": "school:block/co2_gas_cylinder",
+    "0": "school:block/co2_gas_cylinder"
+  },
+  "render_type": "translucent"
+}

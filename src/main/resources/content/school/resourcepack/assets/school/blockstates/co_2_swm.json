@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "school:block/co_2_swm"
+    },
+    "facing=east": {
+      "model": "school:block/co_2_swm",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "school:block/co_2_swm",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "school:block/co_2_swm",
+      "y": 270
+    }
+  }
+}
